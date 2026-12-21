@@ -8,4 +8,5 @@ langchain-chroma
 langchain-google-genai
 chromadb
 sentence-transformers
-pypdf gradio
+pypdf
+gradio
